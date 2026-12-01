@@ -1,0 +1,29 @@
+# Virtual environment
+.venv/
+venv/
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE files
+.vscode/
+.idea/
+
+# Generated datasets
+data/
+output/
+*.hdf5
+*.h5
+
+# Model weights
+*.pt
+*.pth
+checkpoints/
+
+# Logs
+*.log
+
+# Temporary files
+get-pip.py
