@@ -1,0 +1,17 @@
+shape,occlusion_group,count,expected
+SPHERE,light,25,25
+SPHERE,moderate,25,25
+SPHERE,heavy,25,25
+SPHERE,severe,25,25
+CUBE,light,25,25
+CUBE,moderate,25,25
+CUBE,heavy,25,25
+CUBE,severe,25,25
+CYLINDER,light,25,25
+CYLINDER,moderate,25,25
+CYLINDER,heavy,25,25
+CYLINDER,severe,25,25
+CONE,light,25,25
+CONE,moderate,25,25
+CONE,heavy,25,25
+CONE,severe,25,25

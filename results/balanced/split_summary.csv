@@ -1,0 +1,17 @@
+shape,occlusion_group,train,val,test
+SPHERE,light,18,3,4
+SPHERE,moderate,18,4,3
+SPHERE,heavy,17,4,4
+SPHERE,severe,17,4,4
+CUBE,light,18,4,3
+CUBE,moderate,17,4,4
+CUBE,heavy,17,4,4
+CUBE,severe,18,3,4
+CYLINDER,light,17,4,4
+CYLINDER,moderate,17,4,4
+CYLINDER,heavy,18,3,4
+CYLINDER,severe,18,4,3
+CONE,light,17,4,4
+CONE,moderate,18,3,4
+CONE,heavy,18,4,3
+CONE,severe,17,4,4
